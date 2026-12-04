@@ -11,13 +11,15 @@ import wireSawingImg from '../assets/wire-sawing-service-updated.jpg';
 import hydroImg from '../assets/srv-hydro-demo.jpg';
 import coreImg from '../assets/core-drilling-close-up.webp';
 import controlledDemolitionImg from '../assets/controlled-demolition.jpg';
-import wallSawingServiceImg from '../assets/wall-sawing-service.jpg';
+import wallSawingServiceImg from '../assets/wall-sawing-service.webp';
 import floorSawingServiceImg from '../assets/floor-sawing-service.jpg';
 import structuralDismantlingImg from '../assets/structural-dismantling-service.jpg';
 import marineQuayWallServiceImg from '../assets/marine-quay-wall-service.jpg';
-import concreteBreakingServiceImg from '../assets/concrete-breaking-service.jpg';
-import pileTrimmingServiceImg from '../assets/pile-trimming-service.jpg';
+import concreteBreakingServiceImg from '../assets/concrete-breaking-service.webp';
+import pileTrimmingServiceImg from '../assets/pile-trimming-service.webp';
 import surfacePreparationServiceImg from '../assets/surface-preparation-service.jpg';
+import chemicalAnchoringImg from '../assets/chemical-anchoring-rebar.webp';
+import { galleryImages } from '../data/galleryImages';
 
 // 3D Animated Abstract Debris/Structure for the Hero
 const FloatingGeometry = () => {
@@ -64,19 +66,20 @@ const Home = () => {
   };
 
   const services = [
-    { icon: Hammer, title: "Controlled Demolition", desc: "Safe and precise dismantling of structures using engineered methods. Ideal for industrial, commercial, and infrastructure projects requiring vibration-controlled and low-impact demolition.", img: controlledDemolitionImg },
+    { icon: Zap, title: "Concrete Core Drilling", desc: "Precise circular openings in concrete and asphalt for MEP installations, anchor placements, utility penetrations, and structural adjustments.", img: coreImg },
     { icon: Hammer, title: "Wall Sawing", desc: "Accurate cutting of reinforced concrete walls for doors, windows, shafts, and structural openings. Ensures clean, straight, and vibration-controlled cuts.", img: wallSawingServiceImg },
-    { icon: TriangleRight, title: "Wire Sawing", desc: "Specialized cutting for large, thick, or heavily reinforced concrete and steel structures. Ideal for bridges, columns, beams, foundations, and marine structures.", img: wireSawingImg },
     { icon: Hammer, title: "Floor Sawing", desc: "Efficient cutting of concrete slabs, pavements, and industrial floors. Used for expansion joints, utility trenches, and controlled slab removal.", img: floorSawingServiceImg },
-    { icon: Zap, title: "Core Drilling", desc: "Precise circular openings in concrete and asphalt for MEP installations, anchor placements, utility penetrations, and structural adjustments.", img: coreImg },
-    { icon: Anchor, title: "Underwater Cutting", desc: "Advanced underwater concrete cutting for marine and offshore structures. Suitable for quay walls, jetties, bridge foundations, port infrastructure, and underwater demolition works.", img: marineImg },
+    { icon: TriangleRight, title: "Wire Sawing", desc: "Specialized cutting for large, thick, or heavily reinforced concrete and steel structures. Ideal for bridges, columns, beams, foundations, and marine structures.", img: wireSawingImg },
+    { icon: Anchor, title: "Underwater Cutting and Drilling", desc: "Advanced underwater concrete cutting and drilling for marine and offshore structures. Suitable for quay walls, jetties, bridge foundations, port infrastructure, and underwater demolition works.", img: marineImg },
+    { icon: Hammer, title: "Controlled Demolition", desc: "Safe and precise dismantling of structures using engineered methods. Ideal for industrial, commercial, and infrastructure projects requiring vibration-controlled and low-impact demolition.", img: controlledDemolitionImg },
     { icon: Factory, title: "Structural Dismantling", desc: "Systematic dismantling of steel, concrete, and composite structures using engineered sequencing. Ensures safe removal of beams, slabs, columns, and heavy structural components.", img: structuralDismantlingImg },
+    { icon: Anchor, title: "Marine Quay Wall Cutting and Removal", desc: "Specialized cutting and removal solutions for marine infrastructure such as quay walls, breakwaters, jetties, and underwater structural components.", img: marineQuayWallServiceImg },
     { icon: Factory, title: "Industrial Demolition", desc: "Complete demolition solutions for factories, plants, warehouses, and industrial facilities. Includes machinery removal, foundation breaking, and structural dismantling with strict safety compliance.", img: commercialDemoImg },
-    { icon: Anchor, title: "Marine & Quay Wall Cutting", desc: "Specialized cutting solutions for marine infrastructure such as quay walls, breakwaters, jetties, and underwater structural components.", img: marineQuayWallServiceImg },
-    { icon: HardHat, title: "Concrete Breaking & Removal", desc: "Controlled breaking and removal using hydraulic breakers, robotic demolition machines, and cutting tools. Ideal for renovation, repair, and structural modification projects.", img: concreteBreakingServiceImg },
-    { icon: HardHat, title: "Pile Trimming / Breaking", desc: "Professional pile trimming and breaking for construction foundations. Ensures accurate leveling and preparation of piles using safe and efficient breaking methods.", img: pileTrimmingServiceImg },
-    { icon: Droplets, title: "Water Jetting / Hydro Demolition", desc: "High-pressure water jetting for precise and non-vibratory removal of damaged or deteriorated concrete. Hydro demolition protects structural integrity, avoids micro-cracks, and is ideal for bridges, tunnels, marine structures, and repair works requiring clean, controlled concrete removal.", img: hydroImg },
-    { icon: Factory, title: "Surface Preparation & Grinding", desc: "Industrial-grade grinding and surface preparation for concrete floors and slabs. Provides smooth, level surfaces ready for coatings, flooring, or new installations.", img: surfacePreparationServiceImg }
+    { icon: Building2, title: "Chemical Anchoring", desc: "High-strength epoxy and chemical rebar anchoring for structural extensions, heavy equipment mounting, and load-bearing concrete connections.", img: chemicalAnchoringImg },
+    { icon: HardHat, title: "Pile Breaking/Trimming", desc: "Professional pile trimming and breaking for construction foundations. Ensures accurate leveling and preparation of piles using safe and efficient breaking methods.", img: pileTrimmingServiceImg },
+    { icon: HardHat, title: "Concrete Breaking and Removal", desc: "Controlled breaking and removal using hydraulic breakers, robotic demolition machines, and cutting tools. Ideal for renovation, repair, and structural modification projects.", img: concreteBreakingServiceImg },
+    { icon: Droplets, title: "Water Jetting/Hydro Demolition", desc: "High-pressure water jetting for precise and non-vibratory removal of damaged or deteriorated concrete. Hydro demolition protects structural integrity, avoids micro-cracks, and is ideal for bridges, tunnels, marine structures, and repair works requiring clean, controlled concrete removal.", img: hydroImg },
+    { icon: Factory, title: "Surface Preparation and Grinding", desc: "Industrial-grade grinding and surface preparation for concrete floors and slabs. Provides smooth, level surfaces ready for coatings, flooring, or new installations.", img: surfacePreparationServiceImg }
   ];
 
   return (
@@ -211,11 +214,32 @@ const Home = () => {
           className="max-w-7xl mx-auto text-center"
         >
           <h2 className="font-serif text-4xl md:text-6xl font-black tracking-tight mb-4 uppercase">OUR GALLERY</h2>
-          <p className="font-sans text-gray-400 text-lg max-w-2xl mx-auto mb-12">Visual showcase coming soon.</p>
+          <p className="font-sans text-gray-400 text-lg max-w-2xl mx-auto mb-12">Field execution across precision cutting, core drilling, and controlled demolition.</p>
           
-          {/* Empty Gallery Grid Placeholder */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
-            {/* Gallery items will be placed here */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto text-left">
+            {galleryImages.map((item, idx) => (
+              <motion.div
+                key={idx}
+                variants={fadeInUp}
+                className="group relative aspect-[4/5] bg-brand-card border border-white/10 overflow-hidden hover:border-brand-blue/60 transition-all duration-500 shadow-lg"
+              >
+                <img
+                  src={item.src}
+                  alt={item.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="mt-12">
+            <Link
+              to="/gallery"
+              className="inline-block px-8 py-4 bg-white/10 border border-white/20 hover:border-brand-blue/60 hover:bg-white/15 text-white font-bold tracking-widest uppercase rounded transition-all duration-300"
+            >
+              Open Full Gallery
+            </Link>
           </div>
         </motion.div>
       </section>

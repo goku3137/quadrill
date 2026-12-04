@@ -9,12 +9,8 @@ const Footer = () => {
         
         {/* Brand Column */}
         <div className="flex flex-col gap-6">
-          <Link to="/" className="flex gap-2 items-center">
-            <img src="/logo.svg" alt="Quadrill Demolition Logo" className="h-12 w-auto" />
-            <div className="flex flex-col justify-center leading-none">
-              <span className="text-2xl font-black tracking-widest text-white">QUADRILL</span>
-              <span className="text-xs font-bold tracking-[0.2em] text-brand-blue">DEMOLITION</span>
-            </div>
+          <Link to="/" className="inline-flex items-center">
+            <img src="/logo.svg" alt="Quadrill Demolition" className="h-9 md:h-10 w-auto" />
           </Link>
           <p className="text-gray-400 font-sans leading-relaxed">
             Leading the UAE in advanced concrete cutting, controlled demolition, and specialized structural dismantling for complex projects.
@@ -39,19 +35,20 @@ const Footer = () => {
         <div>
           <h4 className="font-serif text-xl font-bold mb-6 uppercase tracking-wider">Our Specialties</h4>
           <ul className="flex flex-col gap-2 font-sans text-gray-400">
-            <li><Link to="/services#controlled-demolition" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Controlled Demolition</Link></li>
-            <li><Link to="/services#industrial-demolition" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Conventional Demolition</Link></li>
-            <li><Link to="/services#structural-dismantling" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Structural Dismantling</Link></li>
-            <li><Link to="/services#marine-quay-wall-cutting" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Marine Demolition & Removal</Link></li>
-            <li><Link to="/services#underwater-cutting" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Underwater Concrete Cutting</Link></li>
-            <li><Link to="/services#pile-trimming-breaking" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Pile Breaking & Trimming</Link></li>
+            <li><Link to="/services#concrete-core-drilling" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Concrete Core Drilling</Link></li>
             <li><Link to="/services#wall-sawing" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Wall Sawing</Link></li>
-            <li><Link to="/services#wire-sawing" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Wire Sawing</Link></li>
             <li><Link to="/services#floor-sawing" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Floor Sawing</Link></li>
-            <li><Link to="/services#core-drilling" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Core Drilling</Link></li>
-            <li><Link to="/services" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Chemical Anchoring</Link></li>
-            <li><Link to="/services" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Excavation Works</Link></li>
-            <li><Link to="/services#surface-preparation-grinding" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Concrete Scarifying</Link></li>
+            <li><Link to="/services#wire-sawing" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Wire Sawing</Link></li>
+            <li><Link to="/services#underwater-cutting-and-drilling" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Underwater Cutting & Drilling</Link></li>
+            <li><Link to="/services#controlled-demolition" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Controlled Demolition</Link></li>
+            <li><Link to="/services#structural-dismantling" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Structural Dismantling</Link></li>
+            <li><Link to="/services#marine-quay-wall-cutting-and-removal" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Marine Quay Wall Cutting and Removal</Link></li>
+            <li><Link to="/services#industrial-demolition" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Industrial Demolition</Link></li>
+            <li><Link to="/services#chemical-anchoring" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Chemical Anchoring</Link></li>
+            <li><Link to="/services#pile-breaking-trimming" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Pile Breaking/Trimming</Link></li>
+            <li><Link to="/services#concrete-breaking-and-removal" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Concrete Breaking & Removal</Link></li>
+            <li><Link to="/services#water-jetting-hydro-demolition" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Water Jetting/Hydro Demolition</Link></li>
+            <li><Link to="/services#surface-preparation-and-grinding" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ChevronRight size={16}/> Surface Preparation & Grinding</Link></li>
           </ul>
         </div>
 

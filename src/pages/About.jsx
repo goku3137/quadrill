@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Target, Eye, Shield, Users } from 'lucide-react';
 import aboutHeroImg from '../assets/home-intro-premium.webp';
-import teamImg from '../assets/concrete-breaking-service.jpg';
+import teamImg from '../assets/quadrill-standard-team.webp';
 
 const About = () => {
   const fadeInUp = {
@@ -41,10 +41,10 @@ const About = () => {
 
       {/* Main Content */}
       <section className="py-32 px-6">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="max-w-6xl mx-auto flex flex-col gap-16">
           <motion.div initial="hidden" whileInView="visible" viewport={{once:true}} variants={fadeInUp}>
             <h2 className="font-serif text-3xl md:text-5xl font-black mb-8 uppercase">The Quadrill <span className="text-brand-blue">Standard</span></h2>
-            <div className="space-y-6 font-sans text-gray-400 text-lg leading-relaxed">
+            <div className="space-y-6 font-sans text-gray-300 text-lg leading-relaxed">
               <p>
                 Quadrill Demolition LLC is a leading specialist in demolition, concrete cutting, and underwater cutting services across the UAE and international markets. With a highly trained team carrying more than 10 years of professional experience, we deliver safe, precise, and technically advanced solutions for industrial, commercial, marine, and oil & gas projects.
               </p>
@@ -55,7 +55,7 @@ const About = () => {
                 Quadrill Demolition LLC is committed to safety, engineering excellence, and reliable project delivery. Every project is executed with strict compliance to international standards, ensuring high-quality results, minimal disruption, and maximum efficiency. Our reputation is built on technical capability, experienced manpower, and consistent performance across diverse demolition and cutting environments.
               </p>
             </div>
-            <div className="mt-12 grid grid-cols-2 gap-8">
+            <div className="mt-12 grid grid-cols-2 gap-8 max-w-lg">
               <div className="border-l-2 border-brand-blue pl-6">
                 <h4 className="font-serif text-3xl font-black text-white mb-2">10+</h4>
                 <p className="font-sans text-brand-blue font-bold text-sm uppercase tracking-widest">Years Experience</p>
@@ -67,9 +67,9 @@ const About = () => {
             </div>
           </motion.div>
           
-          <motion.div initial="hidden" whileInView="visible" viewport={{once:true}} variants={fadeInUp} className="relative h-[600px] rounded-3xl overflow-hidden border border-white/10 shadow-[0_0_50px_rgba(198,170,124,0.15)]">
-            <img src={teamImg} alt="Engineering Team" className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent opacity-80" />
+          <motion.div initial="hidden" whileInView="visible" viewport={{once:true}} variants={fadeInUp} className="relative w-full rounded-3xl overflow-hidden border border-white/10 shadow-[0_0_50px_rgba(198,170,124,0.15)]">
+            <img src={teamImg} alt="Engineering Team" className="w-full h-auto block" />
+            <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 via-transparent to-transparent pointer-events-none" />
           </motion.div>
         </div>
       </section>
