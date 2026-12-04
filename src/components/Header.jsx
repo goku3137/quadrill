@@ -38,18 +38,14 @@ const Header = () => {
       </div>
 
       {/* Main Nav */}
-      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        <Link to="/" onClick={closeMenu} className="flex items-center gap-3 group flex-shrink-0">
-          <img src="/logo-icon.png" alt="Quadrill Logo" className="h-9 md:h-10 w-auto transform group-hover:scale-105 transition-transform duration-300" />
-          <div className="flex flex-col justify-center items-start text-left">
-            <span className="font-sans text-xl md:text-2xl font-black text-white tracking-tighter leading-none group-hover:text-brand-blue transition-colors duration-300">QUADRILL</span>
-            <span className="font-sans text-[9px] md:text-[10px] font-bold text-brand-blue tracking-[0.2em] uppercase mt-0.5">Demolition</span>
-          </div>
+      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center gap-4">
+        <Link to="/" onClick={closeMenu} className="flex items-center group flex-shrink-0">
+          <img src="/logo.svg" alt="Quadrill Demolition" className="h-7 sm:h-8 xl:h-9 w-auto transform group-hover:scale-[1.02] transition-transform duration-300" />
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
-          <ul className="flex gap-5 xl:gap-7">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6">
+          <ul className="flex gap-4 xl:gap-6 whitespace-nowrap">
             {navLinks.map((link) => (
               <li key={link.name}>
                 <Link
