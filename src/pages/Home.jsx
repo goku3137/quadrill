@@ -19,7 +19,6 @@ import concreteBreakingServiceImg from '../assets/concrete-breaking-service.webp
 import pileTrimmingServiceImg from '../assets/pile-trimming-service.webp';
 import surfacePreparationServiceImg from '../assets/surface-preparation-service.jpg';
 import chemicalAnchoringImg from '../assets/chemical-anchoring-rebar.webp';
-import { galleryImages } from '../data/galleryImages';
 
 // 3D Animated Abstract Debris/Structure for the Hero
 const FloatingGeometry = () => {
@@ -201,46 +200,6 @@ const Home = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-brand-blue/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
             </motion.div>
           ))}
-        </motion.div>
-      </section>
-
-      {/* Gallery Section */}
-      <section className="relative w-full py-32 px-6 bg-brand-dark">
-        <motion.div 
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={fadeInUp}
-          className="max-w-7xl mx-auto text-center"
-        >
-          <h2 className="font-serif text-4xl md:text-6xl font-black tracking-tight mb-4 uppercase">OUR GALLERY</h2>
-          <p className="font-sans text-gray-400 text-lg max-w-2xl mx-auto mb-12">Field execution across precision cutting, core drilling, and controlled demolition.</p>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto text-left">
-            {galleryImages.map((item, idx) => (
-              <motion.div
-                key={idx}
-                variants={fadeInUp}
-                className="group relative aspect-[4/5] bg-brand-card border border-white/10 overflow-hidden hover:border-brand-blue/60 transition-all duration-500 shadow-lg"
-              >
-                <img
-                  src={item.src}
-                  alt={item.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="mt-12">
-            <Link
-              to="/gallery"
-              className="inline-block px-8 py-4 bg-white/10 border border-white/20 hover:border-brand-blue/60 hover:bg-white/15 text-white font-bold tracking-widest uppercase rounded transition-all duration-300"
-            >
-              Open Full Gallery
-            </Link>
-          </div>
         </motion.div>
       </section>
 
